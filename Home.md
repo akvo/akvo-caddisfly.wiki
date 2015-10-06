@@ -6,4 +6,5 @@ Akvo Caddisfly is a simple, fast, portable and low cost drinking water testing k
 
 [Caddisfly Hardware] (https://github.com/akvo/caddisfly-hardware-colorimetry)
 
+To check which phones work well with Caddisfly:
 [A list of phones compatible with Caddisfly](https://github.com/akvo/akvo-caddisfly/wiki/Phones)
