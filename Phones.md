@@ -22,7 +22,6 @@ Various phones with Caddisfly
 <td>Unknown</td>
 <td>No</td>
 </tr>
-</table>
 <tr>
 <td>Asus Zenfone C</td>
 <td>Asus Zenfone C</td>
