@@ -15,4 +15,18 @@ Various phones with Caddisfly
 <td>Unknown</td>
 <td>Yes</td>
 </tr>
+<tr>
+<td>Samsung Duos 3</td>
+<td>SM-G313/G316</td>
+<td>Yes</td>
+<td>Unknown</td>
+<td>No</td>
+</tr>
 </table>
+<tr>
+<td>Asus Zenfone C</td>
+<td>Asus Zenfone C</td>
+<td>Yes</td>
+<td>Unknown</td>
+<td>Yes</td>
+</tr>
