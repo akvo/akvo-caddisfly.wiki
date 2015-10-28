@@ -4,13 +4,17 @@ Various phones with Caddisfly
 <tr>
 <th>Phone Name</th>
 <th>Phone Model</th>
-<th>Colometry (Custom Hardware)</th>
-<th>Colometry (Strip Tests)</th>
+<th>OS Version</th>
+<th>App Version</th>
+<th>Colorimetry (Custom Hardware)</th>
+<th>Colorimetry (Strip Tests)</th>
 <th>USB Sensors</th>
 </tr>
 <tr>
 <td>Moto G (First Gen)</td>
 <td>Moto G (First Gen)</td>
+<td>5.1</td>
+<td>0.9 Beta</td>
 <td>Yes</td>
 <td>Unknown</td>
 <td>Yes</td>
@@ -18,6 +22,8 @@ Various phones with Caddisfly
 <tr>
 <td>Samsung Duos 3</td>
 <td>SM-G313/SM-G316</td>
+<td>4.4.4</td>
+<td>0.9 Beta</td>
 <td>Yes</td>
 <td>Unknown</td>
 <td>No</td>
@@ -25,6 +31,8 @@ Various phones with Caddisfly
 <tr>
 <td>Asus Zenfone C</td>
 <td>Asus Zenfone C</td>
+<td>4.4.2</td>
+<td>0.82 Beta</td>
 <td>Yes</td>
 <td>Unknown</td>
 <td>Yes</td>
@@ -32,6 +40,8 @@ Various phones with Caddisfly
 <tr>
 <td>Samsung J5</td>
 <td>SM-J5008</td>
+<td>5.1.1</td>
+<td>0.74 Alpha</td>
 <td>Yes</td>
 <td>Unknown</td>
 <td>Yes</td>
