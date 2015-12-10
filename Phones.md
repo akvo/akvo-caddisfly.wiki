@@ -62,5 +62,5 @@ Various phones with Caddisfly
 <td>0.92 Alpha</td>
 <td>Yes</td>
 <td>Unknown</td>
-<td>No</td>
+<td>Yes</td>
 </tr>
