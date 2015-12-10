@@ -46,3 +46,21 @@ Various phones with Caddisfly
 <td>Unknown</td>
 <td>Yes</td>
 </tr>
+<tr>
+<td>Samsung Core Prime</td>
+<td>SM-G361</td>
+<td>5.1</td>
+<td>0.92 Alpha</td>
+<td>Yes</td>
+<td>Unknown</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Asus Zenfone 2 Laser</td>
+<td>ZE500KL</td>
+<td>5.0</td>
+<td>0.92 Alpha</td>
+<td>Yes</td>
+<td>Unknown</td>
+<td>No</td>
+</tr>
