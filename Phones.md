@@ -70,6 +70,6 @@ Various phones with Caddisfly
 <td>5.1.1</td>
 <td>0.128 Beta</td>
 <td>Yes</td>
-<td>Yes</td>
+<td>no</td>
 <td>Unknown</td>
 </tr>
