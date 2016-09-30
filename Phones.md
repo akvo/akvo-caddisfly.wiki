@@ -16,7 +16,7 @@ Various phones with Caddisfly
 <td>5.1</td>
 <td>0.9 Beta</td>
 <td>Yes</td>
-<td>Unknown</td>
+<td>Yes</td>
 <td>Yes</td>
 </tr>
 <tr>
@@ -32,9 +32,9 @@ Various phones with Caddisfly
 <td>Asus Zenfone C</td>
 <td>Asus Zenfone C</td>
 <td>4.4.2</td>
-<td>0.82 Beta</td>
+<td>0.128 Beta</td>
 <td>Yes</td>
-<td>Unknown</td>
+<td>Yes</td>
 <td>Yes</td>
 </tr>
 <tr>
@@ -43,7 +43,7 @@ Various phones with Caddisfly
 <td>5.1.1</td>
 <td>0.74 Alpha</td>
 <td>Yes</td>
-<td>Unknown</td>
+<td>Yes</td>
 <td>Yes</td>
 </tr>
 <tr>
@@ -59,8 +59,17 @@ Various phones with Caddisfly
 <td>Asus Zenfone 2 Laser</td>
 <td>ZE500KL</td>
 <td>5.0</td>
-<td>0.92 Alpha</td>
+<td>0.115 Alpha</td>
 <td>Yes</td>
 <td>Unknown</td>
 <td>Yes</td>
+</tr>
+<tr>
+<td>Samsung J2</td>
+<td>J200M</td>
+<td>5.1.1</td>
+<td>0.128 Beta</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Unknown</td>
 </tr>
