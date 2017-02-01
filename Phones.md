@@ -73,3 +73,12 @@ Various phones with Caddisfly
 <td>no</td>
 <td>Unknown</td>
 </tr>
+<tr>
+<td>Moto G4 Play</td>
+<td>J200M</td>
+<td>6.0</td>
+<td>-</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
