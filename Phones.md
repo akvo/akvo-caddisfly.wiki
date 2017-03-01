@@ -75,7 +75,7 @@ Various phones with Caddisfly
 </tr>
 <tr>
 <td>Moto G4 Play</td>
-<td>J200M</td>
+<td>-</td>
 <td>6.0</td>
 <td>-</td>
 <td>Yes</td>
