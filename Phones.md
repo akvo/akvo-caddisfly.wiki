@@ -82,3 +82,21 @@ Various phones with Caddisfly
 <td>Yes</td>
 <td>Yes</td>
 </tr>
+<tr>
+<td>Moto E3 Power</td>
+<td>PA4C002IN</td>
+<td>6.0</td>
+<td>-</td>
+<td>Yes</td>
+<td>Unknown</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Xolo Era 2x</td>
+<td>Era 2X (2GB)</td>
+<td>6.0</td>
+<td>-</td>
+<td>Yes</td>
+<td>Unknown</td>
+<td>Unknown</td>
+</tr>
