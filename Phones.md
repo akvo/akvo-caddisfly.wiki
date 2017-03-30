@@ -39,7 +39,7 @@ Requirements for Caddisfly phones
 <td> </td>
 </tr>
 
-
+</table>
 
 
 
