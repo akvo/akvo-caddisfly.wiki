@@ -1,4 +1,4 @@
-Not all phones are immediately compatible with Caddisfly. A quick way to confirm whether the phone you are using is compatible with a given Caddisfly test, is to compare the manufacturer's specifications on a site like http://www.gsmarena.com/ with the table below:
+Not all phones are immediately compatible with Caddisfly. To check if your phone is compatible with a specific Caddisfly test, make sure it matches the requirements given below:
 
 <br>
 <table>
