@@ -1,4 +1,42 @@
-Various phones with Caddisfly
+Not all phones are immediately compatible with Caddisfly. 
+
+Here areRequirements for Caddisfly phones
+<table>
+<tr>
+<th>All</th>
+<th>Colorimetry</th>
+<th>EC/USB tests</th>
+<th>Strip tests</th>
+</tr>
+<tr>
+<td>Minimum Android v.4.4</td>
+<td>Good camera + flash (>8MP)</td>
+<td>USB OTG compatibility</td>
+<td>Camera + Flash</td>
+</tr>
+<tr>
+<td>GPS</td>
+<tdCamera/Flash centered on the vertical axis of the phone</td>
+<td>Good battery life</td>
+<td>OpenCV app</td>
+</tr>
+<tr>
+<td>1.2 Ghz or more CPU (Quad core recommended)</td>
+<td>Less than 16mm spacing between camera and flash</td>
+</tr>
+<tr>
+<td>Accelerometer</td>
+<td>OpenCV app</td>
+</tr>
+
+
+
+
+
+
+
+
+Here is a list of phones that are confirmed to work with certain tests of Caddisfly:
 
 <table>
 <tr>
@@ -100,3 +138,5 @@ Various phones with Caddisfly
 <td>Unknown</td>
 <td>Unknown</td>
 </tr>
+
+
