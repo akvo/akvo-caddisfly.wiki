@@ -1,4 +1,4 @@
-Not all phones are immediately compatible with Caddisfly. 
+Not all phones are immediately compatible with Caddisfly. A quick way to confirm whether the phone you are using is compatible with a given Caddisfly test, is to compare the manufacturer's specifications on a site like http://www.gsmarena.com/ with the table below:
 
 Requirements for Caddisfly phones
 <table>
@@ -43,9 +43,9 @@ Requirements for Caddisfly phones
 
 
 
+This however, does not guarantee that your phone will work with Caddisfly. To do so, you will need to run a calibration and a test of a known sample. Please refer to this document for instructions on how to do this: [SOP: Adding phones to the Caddisfly whitelist](https://docs.google.com/document/d/17XyMQf9R7jWlO4tpe3JizcfoAC4cZ7b74mZ4nj8g9FY/edit?usp=sharing)
 
-
-Here is a list of phones that are confirmed to work with certain tests of Caddisfly:
+Here is a list of phones and the Caddisfly tests they are confirmed to work with:
 
 <table>
 <tr>
