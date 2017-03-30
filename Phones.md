@@ -23,20 +23,20 @@ Not all phones are immediately compatible with Caddisfly. To check if your phone
 <tr>
 <td>1.2 Ghz or more CPU (Quad core recommended)</td>
 <td>Less than 16mm spacing between camera and flash</td>
-<td>android higher than 5.0</td>
-<td> </td>
+<td>Minimum Android v.5.0</td>
+<td>Minimum Android v.5.0</td>
 </tr>
 <tr>
 <td> </td>
 <td>OpenCV app</td>
-<td> </td>
-<td> </td>
+<td>-</td>
+<td>-</td>
 </tr>
 <tr>
-<td> </td>
+<td>-</td>
 <td>Minimum Android v.4.4</td>
-<td> </td>
-<td> </td>
+<td>-</td>
+<td>-</td>
 </tr>
 
 </table>
