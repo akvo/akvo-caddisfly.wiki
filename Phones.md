@@ -147,7 +147,7 @@ Here is a list of phones and the Caddisfly tests they are confirmed to work with
 <td>Unknown</td>
 <td>Unknown</td>
 </tr>
-
+</table>
 Refer to this document for for more information on how to add phones to the Caddisfly whitelist:  
 
 [Adding phones to the Caddisfly whitelist](https://github.com/akvo/caddisfly-hardware-colorimetry/raw/master/Documentation/SOPforaddingphonestotheCaddisflywhitelist.pdf)
