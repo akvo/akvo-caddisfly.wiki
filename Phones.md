@@ -43,7 +43,9 @@ Not all phones are immediately compatible with Caddisfly. A quick way to confirm
 
 
 <br>
-This however, does not guarantee that your phone will work with Caddisfly. To do so, you will need to run a calibration and a test of a known sample. Please refer to this document for instructions on how to do this: [SOP: Adding phones to the Caddisfly whitelist](https://github.com/akvo/caddisfly-hardware-colorimetry/blob/master/Documentation/SOPforaddingphonestotheCaddisflywhitelist.pdf)
+This however, does not guarantee that your phone will work with Caddisfly. To do so, you will need to run a calibration and a test of a known sample. Please refer to this document for instructions on how to do this: 
+
+[Adding phones to the Caddisfly whitelist](https://github.com/akvo/caddisfly-hardware-colorimetry/raw/master/Documentation/SOPforaddingphonestotheCaddisflywhitelist.pdf)
 
 Here is a list of phones and the Caddisfly tests they are confirmed to work with:
 <br>
