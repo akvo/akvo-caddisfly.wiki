@@ -12,8 +12,11 @@ Add drawable/images if required.
 Add strings to the correct strings file. Strings can be found in the `Instruction Text` sheet tab.
 
 3) Run the Android UI Tests with the screenshot option "on" on a real device.
-buildConfigField "String", "testLanguage", "\"en\""
+
+`buildConfigField "String", "testLanguage", "\"en\""`
 
 `./gradlew connectedMainExtInspectAndroidTest`
+
 If the tests succeed pull the screenshots from the device:
+
 `adb pull sdcard/Akvo\ Caddisfly/screenshots .`
