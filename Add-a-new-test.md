@@ -13,7 +13,7 @@ Add strings to the correct strings file. Strings can be found in the `Instructio
 
 3) Run the Android UI Tests with the screenshot option "on" on a real device.
 
-`buildConfigField "Boolean", "TAKE_SCREENSHOTS", "**true**"` 
+`buildConfigField "Boolean", "TAKE_SCREENSHOTS", "true"` 
 
 `./gradlew connectedMainExtInspectAndroidTest`
 
