@@ -27,3 +27,7 @@ resize the screenshots, for example in Linux this can be easily done with this c
 Clone the [akvo-caddisfly-screenshots](https://github.com/akvo/akvo-caddisfly-screenshots) repo and paste the screenshots inside the correct language folder, then push to have the site updated with the new screenshots.
 
 4) If you want to test how your test behaves and see all the instructions without having an external device like the MD610, it is possible to enable the diagnostics mode by tapping the version number at least 10 times in the About Screen.
+
+You can then start your test instructions with:
+
+`adb shell am start -a android.intent.action.VIEW -d "akvo://caddisfly?id=2456d482-dbec-466c-8387-411a4093f6b6" org.akvo.caddisfly`
