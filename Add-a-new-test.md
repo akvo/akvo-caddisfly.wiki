@@ -17,6 +17,10 @@ Add strings to the correct strings file. Strings can be found in the `Instructio
 
 `./gradlew connectedMainExtInspectAndroidTest`
 
+you can also run specific tests, for example:
+` ./gradlew connectedMainExtInspectAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=org.akvo.caddisfly.instruction.ManualInstructionsTest#manual_AllInstructions`
+
+
 If the tests succeed pull the screenshots from the device:
 
 `adb pull sdcard/Akvo\ Caddisfly/screenshots .`
